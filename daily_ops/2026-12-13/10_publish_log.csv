@@ -1,3 +1,4 @@
 "date","platform","post","status","remoteId","message","publishedAt"
 "2026-12-13","Threads","Threads Post 1","failed","","Threads create error 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 09-Jul-26 05:54:17 PDT. The current time is Sunday, 13-Dec-26 07:51:58 PST."",""code"":190,""type"":""OAuthException"",""error_subcode"":0,""fbtrace_id"":""AJuq9fvlShMAd-1xxPU1K-3""}}","2026-12-13T15:51:59.199Z"
 "2026-12-13","Threads","Threads Post 2","failed","","Threads create error 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 09-Jul-26 05:54:17 PDT. The current time is Sunday, 13-Dec-26 07:51:59 PST."",""code"":190,""type"":""OAuthException"",""error_subcode"":0,""fbtrace_id"":""Ats1uxPBdVBAkNMFVGZTnke""}}","2026-12-13T15:51:59.199Z"
+
