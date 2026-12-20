@@ -11,3 +11,4 @@
 "2026-12-19","Threads","Threads Post 2","failed","","Threads create error 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 09-Jul-26 05:54:17 PDT. The current time is Saturday, 19-Dec-26 15:02:14 PST."",""code"":190,""type"":""OAuthException"",""error_subcode"":0,""fbtrace_id"":""A3aZd03GbBMGMWXtvXj5iIG""}}","2026-12-19T23:02:14.533Z"
 "2026-12-19","Threads","Threads Post 2","failed","","Threads create error 400: {""error"":{""message"":""Error validating access token: Session has expired on Thursday, 09-Jul-26 05:54:17 PDT. The current time is Saturday, 19-Dec-26 17:47:50 PST."",""code"":190,""type"":""OAuthException"",""error_subcode"":0,""fbtrace_id"":""ASObu0N57V-uK628QqdjThr""}}","2026-12-20T01:47:50.913Z"
 
+
